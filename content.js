@@ -57,7 +57,7 @@ const SITE = {
       { date: "2019 – 2024", title: "Bachelor’s degree", text: "French University in Egypt, Cairo.", photo: "graduation.webp", alt: "Mahmoud in a graduation gown, Class of 2024" },
       { date: "Jul 2024", title: "Master’s degree", text: "Université de Haute-Alsace, France.", photo: "thesis.webp", alt: "Holding the master thesis" },
       { date: "2024 – 2026", title: "Innovatera", text: "Co-founded the company, then ran its operations as it grew to 50+ people and reached South Korea and the EU." },
-      { date: "Dec 2025", title: "Speaker in Cairo", text: "Presented at the International Workshop on Smart Metal Reject Reduction and Energy.", photo: "speaker.webp", alt: "Presenting at a podium" },
+      { date: "Dec 2025", title: "Conference presentation", text: "Presented at the International Workshop on Smart Metal Reject Reduction and Energy.", photo: "speaker.webp", alt: "Presenting at a podium" },
     ],
   },
 
@@ -90,11 +90,11 @@ const SITE = {
     events: [
       { role: "Usher", where: "African Medical Students Conference", photos: [["usher-1.webp", "Usher at a conference"], ["usher-2.webp", "Usher at a conference"]] },
       { role: "Exhibitor", where: "UFE Job Fair, two editions", photos: [["job-fair-1.webp", "At the UFE Job Fair"], ["job-fair-2.webp", "At the UFE Job Fair 2026"]] },
-      { role: "Participant", where: "AI Everything, with Innovatera", photos: [["ai-everything-1.webp", "At AI Everything"], ["ai-everything-2.webp", "At AI Everything"]] },
+      { role: "Participant", where: "AI Everything exhibition, representing Innovatera", photos: [["ai-everything-1.webp", "At AI Everything"], ["ai-everything-2.webp", "At AI Everything"]] },
       { role: "Judge", where: "Hult Prize UFE and Innovation BNU Hackathon", photos: [["judge-bnu.webp", "Judge at the BNU Innovation Forum"], ["forum-winners.webp", "With the Innovation Forum winners"]] },
       { role: "Mentor and judge", where: "AUF regional Hackathon", photos: [["auf-judge.webp", "Group photo at the AUF Hackathon"]] },
-      { role: "Speaker", where: "International Workshop on Smart Metal Reject Reduction and Energy (IWSMR²), Cairo, December 2025", photos: [["speaker-award.webp", "Speaker award at the workshop"]] },
-      { role: "1st place", where: "Innovation competition, UFE and UQAT, January 2024", photos: [["first-place.webp", "The winning team holding certificates"]] },
+      { role: "Presenter", where: "International Workshop on Smart Metal Reject Reduction and Energy (IWSMR²), Cairo, December 2025", photos: [["speaker-award.webp", "Speaker award at the workshop"]] },
+      { role: "Competitor", where: "1st place at Innovation competition, UFE and UQAT, January 2025", photos: [["first-place.webp", "The winning team holding certificates"]] },
     ],
     education: [
       { degree: "Master’s in Mechatronics", school: "Université de Haute-Alsace, France", dates: "Jul 2024", note: "GPA 15.5/20" },
