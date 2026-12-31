@@ -21,7 +21,7 @@ const SITE = {
     { label: "Facebook", url: "https://web.facebook.com/mahmoud.hazem21" },
     { label: "X", url: "https://x.com/Mahmoud52985036" },
     { label: "ResearchGate", url: "https://www.researchgate.net/profile/Mahmoud-Hazem-7" },
-    { label: "LinkedIn", url: "" },
+    { label: "LinkedIn", url: "https://www.linkedin.com/in/mahmoud-hazem-2a2489222/" },
   ],
 
   /* ---------------- HOME ---------------- */
@@ -32,7 +32,7 @@ const SITE = {
     portrait: "portrait-suit.webp", portraitAlt: "Mahmoud Hazem in a dark suit and red tie",
     aboutTitle: "Co-founder of Innovatera.",
     aboutText: "I run operations, build partnerships and organize programs and events.",
-    aboutPhoto: "outdoors.webp", aboutPhotoAlt: "Mahmoud outdoors, smiling, in a green polo",
+    aboutPhoto: "jf1st.jpeg", aboutPhotoAlt: "Mahmoud outdoors, smiling, in a grey suit",
     stats: [["4 to 50+", "team members"], ["10+", "partnerships"], ["5+", "signed contracts"], ["1,000+", "learners reached"]],
     areas: [
       ["Operations", "Day-to-day operations, documents, processes and delivery.", "experience"],
